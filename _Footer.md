@@ -1,5 +1,14 @@
 # 3aransia
 
+## List of abreveations
+
+- LDM	Latin/Digit Moroccan
+- LDA	Latin/Digit Arabic
+- MA	Moroccan Arabic
+- A	Arabic
+
+## Glossary
+
 Moroccan Language Recognition Framework 
 
 Email : 3aransia (at) 3aransia (dot) com
